@@ -1,0 +1,88 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\pdfpagewidth=210mm
+\pdfpageheight=297mm
+\setlength{\textwidth}{162mm}
+\setlength{\textheight}{252mm}
+\setlength{\oddsidemargin}{-1.4mm}
+\setlength{\topmargin}{-19mm}
+\setlength{\headheight}{0pt}
+\setlength{\headsep}{11mm}
+\begin{document}
+\small
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+{\small PATTERN ATLAS \hfill FOLIO II \enspace / \enspace 01}\par\medskip\hrule\bigskip
+{\LARGE Eighteen petals}\hfill Lower left\par\smallskip
+Tashfinia Madrasa, Tlemcen, Algeria. Watercolor by \'Edouard Danjoy.\par\medskip
+{\small Three complete flowers in the lower row have a dominant angular frequency of 18 in the sampled brightness. Three centers give only a short baseline. The upper row and the vertical continuation are inferred.}\par
+\medskip\textbf{1. Count the petals}\quad Follow one dark petal around a full flower in the lower strip. There are eighteen. Each petal takes up one eighteenth of a turn. Its mirror axis cuts that angle in half.
+\[ \alpha=\frac{\pi}{18},\qquad\theta_k=2k\alpha\]
+Here k runs from 0 to 17. Set the distance d between neighboring large flowers to one unit. Our fitted petal half-width is w = 0.0462d.
+\[ R_k=\begin{pmatrix}\cos\theta_k&-\sin\theta_k\\\sin\theta_k&\cos\theta_k\end{pmatrix}\]
+\medskip\textbf{2. Find the shoulder}\quad Take O as the center. The line at height w meets the bisector at C. The edge from C back to the axis runs parallel to the next petal and meets the axis at T.
+\[ C=(w\cot\alpha,w),\quad |OT|=\frac{w}{\sin 2\alpha}\]
+Subtract the horizontal run of the sloping edge from the first coordinate of C. The ratio of the two radii stays fixed as the width changes.
+\[ \begin{aligned}|OT|&=w(\cot\alpha-\cot 2\alpha)\\&=w\csc 2\alpha\\[3pt]\frac{|OC|}{|OT|}&=\frac{\sin 2\alpha}{\sin\alpha}=2\cos\alpha\end{aligned}\]
+\medskip\textbf{3. Join two rows}\quad The next row sits half a step across. Six lobes are visible on a clipped half-flower. We complete it with twelve petals and place its center a distance d from its two large neighbors.
+\[ h^2+\left(\frac{d}{2}\right)^2=d^2\]
+The ideal height follows from a right triangle. In the watercolor the row height measures about 0.853d. The ideal height is about 0.866d. The comparison uses the measured spacing.
+\[ h=\frac{\sqrt{3}}{2}d,\qquad B=\left(\frac d2,h\right)\]
+\medskip\textbf{4. Extend the border}\quad A half-step takes a large flower to a small one. A full color repeat takes two rows. One rectangle of width d and height 2h holds one flower of each kind.
+\[ \Lambda=\left\{(md,2nh):m,n\in\mathbb Z\right\}\]
+The large centers lie on the lattice and the smaller centers on its translate by B. The interior flowers have different rotational orders. Only multiples of a sixth of a turn preserve both isolated cores.
+\[ \mathcal C=\Lambda\cup(B+\Lambda),\quad A=2dh=\sqrt3\,d^2\]
+\medskip\textbf{Complete a single petal}\quad Let a be the distance to the outer tip M. Join T to C, then to G and M. Reflect that path about the axis and copy it around O. The end lengths, little stars and outer joins are fitted to the painting.
+\[ \begin{aligned}G&=(a-w/\sqrt3,w),\quad M=(a,0)\\a_{18}&=d/2-2w\\a_{12}&=a_{18}-4w/\sqrt3\end{aligned}\]
+\vfill\hrule\smallskip {\small After B. Wichmann (2021), C. S. Kaplan and D. H. Salesin (2004), and C. S. Kaplan (2005).}\clearpage
+{\small PATTERN ATLAS \hfill FOLIO II \enspace / \enspace 02}\par\medskip\hrule\bigskip
+{\LARGE Blue and gold}\hfill Middle left\par\smallskip
+Tashfinia Madrasa, Tlemcen, Algeria. Watercolor by \'Edouard Danjoy.\par\medskip
+{\small Ten measured flower centers fit the two offset grids with a root-mean-square error of 0.23\% of D. The damaged lower edge and the pale left edge make the fit less certain. The factor eight in the mesh is a modeling choice.}\par
+\medskip\textbf{1. Two colors, one grid}\quad Find a blue flower in the middle-left panel. The next blue flower is one distance D across. The nearest gold flower lies halfway across and halfway up.
+\[ \boldsymbol{\delta}=\frac D2(1,1),\quad \|\boldsymbol{\delta}\|=\frac D{\sqrt2}\]
+For the colored model, one square contains a central blue flower and four quarters of gold flowers. The tiny stars at their hearts reverse these colors.
+\[ B_{ij}=D(i,j),\qquad G_{ij}=B_{ij}+\boldsymbol{\delta}\]
+\medskip\textbf{2. Cross two rays}\quad Let M be a distance m to the right of O. Draw two rays of opposite slope from O and M. Their common height puts V exactly halfway across. V is a tip of the small central star.
+\[ y=tx=t(m-x),\quad t=\tan\frac{\pi}{8}\]
+Let a be the valley radius. The fitted distance m is (1 + $\sqrt2$)a, so multiplying it by t gives a. Solving for the intersection fixes both coordinates.
+\[ \begin{aligned}t&=\sqrt2-1,\quad m=(1+\sqrt2)a\\V&=\frac m2(1,t)=\frac a2(1+\sqrt2,1)\end{aligned}\]
+\medskip\textbf{3. Fold one petal}\quad Follow the edge from V through M and G to the bend H. Reflect it about the line through O and V. Eight rotations of the completed petal close the flower.
+\[ F=\frac{1}{\sqrt2}\begin{pmatrix}1&1\\1&-1\end{pmatrix}\]
+The line of reflection has slope t. It fixes V and H. The bends are chosen to follow the painted joins. Each rotation advances through one eighth of a turn.
+\[ \begin{aligned}G/a&=(1+2\sqrt2,\,2-\sqrt2)\\H/a&=(1+2\sqrt2,\,3-\sqrt2)\\F^2&=I,\qquad FH=H\end{aligned}\]
+\medskip\textbf{4. Exchange the colors}\quad The fitted octagon has apothem b = (1 + 2$\sqrt2$)a. The joining star sits b + a across and as far up. Four such horizontal steps reach the next blue center.
+\[ D=4(b+a)=8(1+\sqrt2)a\]
+For one colored square T, translate by any whole number of side lengths along either axis. The painted band above these flowers has its own design and is excluded.
+\[ \mathcal P=\bigcup_{i,j\in\mathbb Z}\left(T+D(i,j)\right)\]
+\medskip\textbf{Check the reflection}\quad The reflection matrix is symmetric and squares to the identity. Its unit eigenvector along the fold makes an angle of one sixteenth of a turn to the horizontal. The orthogonal direction reverses.
+\[ F\binom{1}{t}=\binom{1}{t},\quad F\binom{-t}{1}=-\binom{-t}{1}\]
+\vfill\hrule\smallskip {\small After B. Wichmann (2021), C. S. Kaplan and D. H. Salesin (2004), and C. S. Kaplan (2005).}\clearpage
+{\small PATTERN ATLAS \hfill FOLIO II \enspace / \enspace 03}\par\medskip\hrule\bigskip
+{\LARGE Diamonds and stars}\hfill Far right\par\smallskip
+Tashfinia Madrasa, Tlemcen, Algeria. Watercolor by \'Edouard Danjoy.\par\medskip
+{\small Fitting 39 centers along the lower section gives a root-mean-square displacement of 1.47\% of p. The ratio b/p = 1/3 approximates the painted outlines. The model restores irregular colors and joins.}\par
+\medskip\textbf{1. Divide the strip}\quad On the right edge, a large diamond touches a small star point to point. Let p be the spacing of their centers and b the star radius. The fitted model gives the diamond twice that radius.
+\[ p=2b+b=3b\]
+Relative to its center, the diamond is the intersection of four half-planes. The two-to-one ratio is a simplifying fit to the drawing.
+\[ D=\{(x,y):|x|+|y|\le 2b\}\]
+\medskip\textbf{2. Turn a square}\quad Start with a square of corner radius b. Turn a copy by one eighth of a revolution. Their union makes an eight-pointed star. At the fitted angle its valley V lies on two edges.
+\[ S=Q\cup R_{\pi/4}Q\]
+Intersect the upright edge x = b/$\sqrt2$ with the diagonal x + y = b. For any turn up to $\pi/4$, the bisector projects OV onto the horizontal distance b/$\sqrt2$.
+\[ \begin{aligned}|OV|&=\frac{b}{\sqrt2\cos(\theta/2)}\\[3pt] V_{\pi/4}&=b\left(\frac1{\sqrt2},1-\frac1{\sqrt2}\right)\\|OV_{\pi/4}|^2&=b^2(2-\sqrt2)\end{aligned}\]
+\medskip\textbf{3. Read the rows}\quad Number the columns i from the central dark diamond and count rows j downward. An even sum gives a diamond. An odd sum gives a star. Every step changes the shape.
+\[ C_{ij}=p(i,j),\qquad s_{ij}=(-1)^{i+j}\]
+The signs +1 and $-$1 mark diamonds and stars. A shift of one column and one row preserves the sign. It can still change the color of the tile.
+\[ s_{i+u,j+v}=s_{ij}\iff u+v\equiv0\pmod 2\]
+\medskip\textbf{4. Wait for the colors}\quad Every other row is dark. In the rows between, sage and ochre exchange places after two steps down. The colors return after four. One repeat contains eight sites.
+\[ \Lambda=\{(2mp,4np):m,n\in\mathbb Z\}\]
+A block two columns wide and four rows high contains four of each shape. The illustration extends the strip sideways to display the periodic rule. The watercolor shows only a narrow band.
+\[ A=(2p)(4p)=8p^2=72b^2\]
+\medskip\textbf{How much of the strip carries color?}\quad Divide the star into sixteen triangles. Each has adjacent radii b and |OV| and included angle $\pi/8$. One diamond and one star occupy two squares of pitch p. Ignoring grout, the predicted colored area is about 57.5\%.
+\[ \begin{aligned}A_S&=8b|OV|\sin(\pi/8)\\&=4(2-\sqrt2)b^2\\[3pt]\frac{8b^2+A_S}{2p^2}&=\frac{16-4\sqrt2}{18}\end{aligned}\]
+\vfill\hrule\smallskip {\small After B. Wichmann (2021), C. S. Kaplan and D. H. Salesin (2004), and C. S. Kaplan (2005).}\clearpage
+\end{document}
