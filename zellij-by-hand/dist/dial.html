@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+ <title>Zellij · The turning plate</title>
+ <meta name="description" content="Turn the dial to study three more mosaics painted by Édouard Danjoy in Tlemcen. Trace the rules of their construction with interactive diagrams and LaTeX.">
+ <meta name="theme-color" content="#29151c">
+ <link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
+ <link rel="preload" href="./assets/serif.woff" as="font" type="font/woff" crossorigin>
+ <link rel="preload" href="./assets/italic.woff" as="font" type="font/woff" crossorigin>
+ <link rel="preload" href="./assets/sans.woff" as="font" type="font/woff" crossorigin>
+ <link rel="stylesheet" href="./folio/paper.css">
+ <script type="module" src="./folio/book.js"></script>
+</head>
+<body>
+<svg width="0" height="0" class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h20m-8-8 8 8-8 8"/></symbol>
+ <symbol id="cross" viewBox="0 0 24 24"><path d="m4 4 16 16m0-16L4 20"/></symbol>
+ <symbol id="wide" viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M4 15v5h5M15 20h5v-5"/></symbol>
+ <symbol id="turn" viewBox="0 0 24 24"><path d="M20 10a8 8 0 0 0-14-3L3 10m0-5v5h5M4 14a8 8 0 0 0 14 3l3-3m0 5v-5h-5"/></symbol>
+ <symbol id="out" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></symbol>
+ <symbol id="paper" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></symbol>
+</svg>
+<div id="cover">
+ <header>
+  <div class="mark"><span>Folio II</span></div>
+  <nav><a class="first" href="./first.html">Folio I <svg><use href="#out"/></svg></a><button data-panel="plate" class="original"><img id="source" width="800" height="522" src="./assets/tashfinia.webp" alt="Édouard Danjoy’s watercolor of panels at the Tashfinia Madrasa"><span>Original<span class="long"> plate</span></span></button><button data-panel="sources">Sources</button></nav>
+ </header>
+ <main class="instrument">
+  <section class="intro">
+   <div class="kicker">Tlemcen, Algeria</div>
+   <h1>Zellij</h1>
+   <p>Three patterns hidden in Édouard Danjoy’s watercolor of the Tashfinia Madrasa. Turn the dial to find their geometry.</p>
+  </section>
+  <figure class="mechanism">
+   <div class="disk">
+    <canvas id="dial" width="1000" height="1000" tabindex="0" role="slider" aria-label="Turn the mosaic dial" aria-valuemin="1" aria-valuemax="3" aria-valuenow="1"></canvas>
+    <button class="lens" id="enter" aria-label="Open selected study"></button>
+    <span class="pointer"></span>
+   </div>
+   <figcaption><svg><use href="#turn"/></svg> Drag to turn &nbsp;·&nbsp; Select the center to enter</figcaption>
+  </figure>
+  <section class="selection" aria-label="Select a pattern">
+   <div class="ruler"><div class="tiny" id="counter">Study 01 / 03</div><hr><button id="prev" aria-label="Previous study"><svg class="left"><use href="#arrow"/></svg></button><button id="next" aria-label="Next study"><svg><use href="#arrow"/></svg></button></div>
+   <div aria-live="polite" id="current"><h2 id="selected">Eighteen petals</h2><div id="intro-math"></div></div>
+   <a class="go" id="open-study" href="#sun">Explore pattern <svg><use href="#arrow"/></svg></a>
+  </section>
+ </main>
+ <noscript>Enable JavaScript for the interactive dial. <a href="./folio/tex/Zellij.pdf">Read the equations</a></noscript>
+</div>
+<main id="essay" hidden>
+ <header class="bookbar">
+  <a href="#home" id="return"><svg class="left"><use href="#arrow"/></svg> Dial</a>
+  <button id="book-title" data-panel="index" title="Choose a pattern">Studies</button>
+  <nav><button data-panel="plate">Plate</button><button data-panel="sources">Sources</button></nav>
+ </header>
+ <section class="spread">
+  <div class="picture">
+   <div class="frame">
+    <canvas id="view" role="img" aria-label="Construction diagram"></canvas>
+    <div class="compare-tag" hidden>Source</div>
+   </div>
+   <div class="tools"><button id="compare" aria-pressed="false">Compare</button><span id="surface-note"></span><label id="opacity" hidden>Source <input id="mix" min="0" max="1" step=".01" value=".5" type="range" aria-label="Model opacity"> Model</label><button id="expand" aria-label="Expand diagram"><svg><use href="#wide"/></svg></button></div>
+  </div>
+  <div class="story" id="story"></div>
+ </section>
+ <nav class="track" aria-label="Construction steps"><div id="progress"></div><button data-step="0">Source</button><button data-step="1">Construct</button><button data-step="2">Join</button><button data-step="3">Repeat</button></nav>
+</main>
+<dialog id="sheet" aria-labelledby="modal-title">
+ <div class="inside">
+  <div class="sheet-head"><h2 id="modal-title"></h2><button id="close" aria-label="Close"><svg><use href="#cross"/></svg></button></div>
+  <div id="pages"></div>
+ </div>
+</dialog>
+<canvas id="sampler" hidden></canvas>
+</body>
+</html>
