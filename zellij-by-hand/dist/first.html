@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Geometry of Zellij · Pattern Atlas</title>
+<meta name="description" content="Three interactive studies of the Tashfinia Madrasa’s zellij in Tlemcen, Algeria. Follow a watercolor through measured diagrams to repeating mosaics.">
+<meta name="theme-color" content="#f8f6ef">
+<link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
+<link rel="preload" href="./assets/serif.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="./assets/italic.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="./assets/sans.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./atlas.js"></script>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V4h5M16 4h5v5M3 15v5h5M16 20h5v-5"/></symbol>
+  <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="wheel" viewBox="0 0 24 24"><rect x="5" y="1.6" width="14" height="20.8" rx="7"/><path d="M12 6v4"/></symbol>
+  <symbol id="overlap" viewBox="0 0 24 24"><path d="M12 2v20M9 5H3v14h6M15 5h6v14h-6M15 9l4-4m-4 9 6-6m-6 11 6-6m-1 6 1-1"/></symbol>
+  <symbol id="compass" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.3"/><path d="M11 7 4 22M13 7l7 15M3.5 12a11 11 0 0 0 17 0M12 2V1"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 6C9 4 6 3 2 4v15c4-1 7 0 10 2 3-2 6-3 10-2V4c-4-1-7 0-10 2v15"/></symbol>
+  <symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+  <symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+  <symbol id="go" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></symbol>
+  <symbol id="back" viewBox="0 0 24 24"><path d="m10 4-8 8 8 8M2 12h20"/></symbol>
+  <symbol id="playmark" viewBox="0 0 24 24"><path d="m6 4 14 8-14 8Z" fill="currentColor"/></symbol>
+  <symbol id="stopmark" viewBox="0 0 24 24"><path d="M7 4v16M17 4v16" stroke-width="4"/></symbol>
+</svg>
+<header>
+ <nav aria-label="Main">
+  <button class="original" data-open="lightbox" aria-label="View the original watercolor">
+   <img id="watercolor" src="./assets/tashfinia.webp" width="800" height="522" alt="Édouard Danjoy’s watercolor of the Tashfinia Madrasa in Tlemcen. Rosettes fill the upper left, a blue star sits in the middle, and alternating medallions occupy the right.">
+   <span>Original <span class="wide">plate</span></span><svg class="ic"><use href="#expand"/></svg>
+  </button>
+  <a href="./dial.html">Folio II</a><button data-open="sources">Sources</button>
+ </nav>
+</header>
+<canvas id="plate-display" hidden aria-hidden="true"></canvas>
+<main id="plate">
+ <section class="intro" aria-labelledby="heading">
+   <h1 id="heading">Geometry of <em>Zellij</em></h1>
+   <div class="caption"><span>Tashfinia Madrasa</span><span>Tlemcen, Algeria</span></div>
+ </section>
+ <div class="guide">
+  <p>Choose a pattern to follow its construction.</p>
+  <div class="reveal">
+   <button id="paint" title="Show the watercolor">Watercolor</button>
+   <input type="range" min="0" max="100" value="61" id="split" aria-label="Reveal the geometry in all three studies">
+   <button id="construct" title="Show the geometry">Geometry</button>
+  </div>
+ </div>
+ <nav class="prints" aria-label="Pattern studies">
+  <a href="#rosettes" data-id="0">
+   <canvas id="print0" aria-hidden="true"></canvas>
+   <div class="legend"><span class="serial">01</span><h2>Radial rosettes</h2><svg class="ic"><use href="#go"/></svg></div>
+   <img class="mini-eq" src="./math/rosSmall.svg" alt="r sub j equals w cosecant of j pi over twenty" style="width:4.451164em;aspect-ratio:4.451164/1.406844">
+  </a>
+  <a href="#star" data-id="1">
+   <canvas id="print1" aria-hidden="true"></canvas>
+   <div class="legend"><span class="serial">02</span><h2>Eight-pointed star</h2><svg class="ic"><use href="#go"/></svg></div>
+   <img class="mini-eq" src="./math/starSmall.svg" alt="P equals the quantity five plus four square roots of two times Q" style="width:6.611661em;aspect-ratio:6.611661/1.242031">
+  </a>
+  <a href="#alternating" data-id="2">
+   <canvas id="print2" aria-hidden="true"></canvas>
+   <div class="legend"><span class="serial">03</span><h2>Alternating motifs</h2><svg class="ic"><use href="#go"/></svg></div>
+   <img class="mini-eq" src="./math/altSmall.svg" alt="r sub A equals square root of two times r sub B" style="width:4.398507em;aspect-ratio:4.398507/1.242031">
+  </a>
+ </nav>
+ <noscript>Enable JavaScript to explore the geometric studies.</noscript>
+ <footer><span>After a watercolor by Édouard Danjoy</span><button data-open="method">Method <svg class="ic"><use href="#go"/></svg></button></footer>
+</main>
+<main id="journey" hidden>
+ <section class="workbench" aria-labelledby="study-name">
+   <div class="study-head">
+    <a id="return" href="#plate"><svg class="ic"><use href="#back"/></svg>Gallery</a>
+    <div class="index-name"><img id="study-icon" alt="" width="36" height="36"><h1 id="study-name" tabindex="-1"></h1></div>
+    <div class="instruments">
+     <button data-open="comparison" title="Compare with watercolor" aria-label="Compare with watercolor"><svg class="ic"><use href="#overlap"/></svg><span>Compare</span></button>
+     <button id="widen" data-open="field" title="Enlarge drawing" aria-label="Enlarge drawing"><svg class="ic"><use href="#expand"/></svg></button>
+    </div>
+   </div>
+   <div class="draft">
+    <canvas id="drawing" role="img" aria-label="Study diagram"></canvas>
+    <nav class="timeline" aria-label="Construction stages">
+     <div class="thread"><div></div></div>
+     <button data-step="0">Source</button><button data-step="1">Setup</button><button data-step="2">Solve</button><button data-step="3">Rotate</button><button data-step="4">Tile</button><button data-step="5">Repeat</button>
+    </nav>
+    <div id="orbit" hidden>
+     <button id="play" title="Play rotations" aria-label="Play rotations"><svg class="ic"><use id="play-icon" href="#playmark"/></svg></button>
+     <input id="copies" type="range" min="0" max="19" step="1" value="19" aria-label="Rotation index k">
+     <output id="angle" for="copies"></output>
+    </div>
+    <div class="prompt">
+     <button id="scroll-help"><svg class="ic"><use href="#wheel"/></svg><span>Scroll to construct</span></button>
+     <button id="full-pattern" data-open="field" hidden><svg class="ic"><use href="#expand"/></svg>Explore pattern</button>
+    </div>
+   </div>
+   <div class="paper">
+    <div id="step-copy" aria-live="polite" aria-atomic="true"></div>
+    <div class="actions">
+     <button data-open="math"><svg class="ic"><use href="#compass"/></svg>Full derivation</button>
+     <a id="next" hidden href="#star">Next study</a>
+    </div>
+   </div>
+ </section>
+</main>
+<dialog id="sheet" aria-labelledby="sheet-title">
+ <div class="sheet-inner">
+  <button class="close" aria-label="Close" data-close><svg class="ic"><use href="#cross"/></svg></button>
+  <div class="eyebrow" id="sheet-label"></div>
+  <h2 id="sheet-title"></h2>
+  <div id="notes"></div>
+ </div>
+</dialog>
+<dialog id="viewer" aria-labelledby="viewer-title">
+ <div class="viewer-screen">
+  <div class="viewer-head"><h2 id="viewer-title"></h2>
+   <button class="close" aria-label="Close" data-close><svg class="ic"><use href="#cross"/></svg></button>
+  </div>
+  <div id="surface"><canvas id="detail" role="img" aria-label="Enlarged view"></canvas></div>
+  <div id="view-tools">
+   <div id="magnify"><button id="out" aria-label="Zoom out"><svg class="ic"><use href="#minus"/></svg></button><button id="reset" aria-label="Reset zoom and position">Reset</button><button id="in" aria-label="Zoom in"><svg class="ic"><use href="#plus"/></svg></button></div>
+   <div id="mix"><label for="balance">Watercolor</label><input type="range" min="0" max="100" value="50" id="balance" aria-label="Reconstruction opacity"><label for="balance">Model</label></div>
+   <button id="original-view" hidden>View original</button>
+   <button id="export">Save SVG</button>
+  </div>
+  <div id="view-caption"></div>
+ </div>
+</dialog>
+</body>
+</html>
