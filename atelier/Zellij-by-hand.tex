@@ -1,0 +1,102 @@
+\documentclass[10pt]{article}
+\usepackage{amsmath,amssymb}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\usepackage[colorlinks=true,urlcolor=teal]{hyperref}
+\usepackage{xcolor}
+\pdfpagewidth=210mm
+\pdfpageheight=297mm
+\setlength{\textwidth}{167mm}
+\setlength{\textheight}{259mm}
+\setlength{\oddsidemargin}{-4mm}
+\setlength{\topmargin}{-20mm}
+\setlength{\headheight}{0pt}
+\setlength{\headsep}{10mm}
+\begin{document}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{5pt}
+
+{\small PATTERN ATLAS \hfill ZELLIJ BY HAND \enspace / \enspace A}\par\medskip\hrule\bigskip
+{\LARGE Eighteen petals}\hfill Lower left\par\smallskip
+\href{https://commons.wikimedia.org/wiki/File:Madrasa_Tachfinia_16-572162.jpg}{Tashfinia Madrasa, Tlemcen, Algeria}. Watercolor by \'Edouard Danjoy.\par\medskip
+\bigskip{\large\textbf{Score the guides}}\par\smallskip Mark the center O in the mortar. Draw eighteen rays for the petal axes. Bisect the gap between two rays. This line meets the petal edge at C, a height w above the axis.
+\[\alpha=\frac{\pi}{18},\qquad C=(w\cot\alpha,w)\]
+Set the horizontal distance between consecutive large flowers to d. The measured petal half-width is modeled by w/d = 0.0462. The image supplies eighteen sectors. In the Euclidean plane, the two right triangles give the following relations.
+\[|OC|=\frac{w}{\sin\alpha},\quad |OT|=\frac{w}{\sin2\alpha},\quad\frac{|OC|}{|OT|}=2\cos\alpha\]
+{\small Rosette construction \href{https://grail.cs.washington.edu/wp-content/uploads/2015/08/kaplan-2004-isp.pdf\#page=11}{Kaplan \& Salesin, fig. 9, p. 107}.\quad See also \href{https://grail.cs.washington.edu/wp-content/uploads/2015/08/kaplan-2004-isp.pdf\#page=19}{Kaplan \& Salesin, appendix A, p. 115}.}\par\medskip
+\bigskip{\large\textbf{Cut one petal}}\par\smallskip Start with a strip of fired, glazed clay as wide as the petal. Remove four corners. Keep this six-sided piece as the pattern for the next seventeen.
+\[|OT|=w\bigl(\cot\alpha-\cot 2\alpha\bigr)\]
+The edge TC runs parallel to the next petal axis. Its horizontal run is w cot(2$\alpha$). The outer shoulder G and tip M follow a fitted end cut. Four triangular offcuts and the petal exactly recover the original strip.
+\[a=d/2-2w,\quad G=(a-w/\sqrt3,w),\quad M=(a,0)\]
+{\small Path geometry \href{https://grail.cs.washington.edu/wp-content/uploads/2015/08/kaplan-2004-isp.pdf\#page=11}{Kaplan \& Salesin, fig. 9, p. 107}.\quad See also \href{https://archive.aramcoworld.com/issue/200103/zillij.in.fez.htm}{Werner, Zillij in Fez, 2001}.}\par\medskip
+\bigskip{\large\textbf{Close the flower}}\par\smallskip Seat the dark star first. Lay a petal against it, then slip a four-sided kite into the gap. Turn the same pair one sector at a time.
+\[z_k=z_0\,e^{2\pi i k/18},\quad 0\le k<18\]
+Here z represents a vertex relative to O. Apply the rotation to every vertex, with integer k starting at zero. It preserves lengths, so the same templates work all around the flower. The names kite and petal follow Wichmann. The counts describe this reconstruction.
+\[\left|z_k\right|=\left|z_0\right|,\qquad N=1+18(1+1)=37\]
+{\small Rotation and reflection \href{https://grail.cs.washington.edu/wp-content/uploads/2015/08/kaplan-2004-isp.pdf\#page=10}{Kaplan \& Salesin, fig. 7, p. 106}.\quad See also \href{https://tilingsearch.mit.edu/intro.pdf\#page=3}{Wichmann, p. 3}.}\par\medskip
+\bigskip{\large\textbf{Bridge the rows}}\par\smallskip Fit the turquoise shoulders and small stars. Set a smaller flower halfway across the gap between two large ones. This puts three centers at the corners of an equilateral triangle.
+\[h=\sqrt{d^2-(d/2)^2}=\frac{\sqrt3}{2}d\]
+The triangle is a model choice. With alternating flower types a full vertical period takes two rows. The ideal cell has one large and one small flower and includes the pieces shared across its edges. The assignment of the small joins is inferred.
+\[\Lambda=\{(md,2nh):m,n\in\mathbb Z\},\qquad A=2hd=\sqrt3\,d^2\]
+{\small Repeat principle \href{https://tilingsearch.mit.edu/intro.pdf\#page=4}{Wichmann, p. 4}.\quad See also \href{https://journals.openedition.org/archeosciences/pdf/6947\#page=5}{Charpentier et al., sec. 3, p. 268}.}\par\medskip
+\vfill\hrule\smallskip {\small The cited papers supply geometric methods. Dimensions, cut counts and setting order are reconstructed here.}\clearpage
+{\small PATTERN ATLAS \hfill ZELLIJ BY HAND \enspace / \enspace B}\par\medskip\hrule\bigskip
+{\LARGE Blue and gold}\hfill Middle left\par\smallskip
+\href{https://commons.wikimedia.org/wiki/File:Madrasa_Tachfinia_16-572162.jpg}{Tashfinia Madrasa, Tlemcen, Algeria}. Watercolor by \'Edouard Danjoy.\par\medskip
+\bigskip{\large\textbf{Meet at a point}}\par\smallskip In the blue flower, mark the midpoints M and M$'$ of two neighboring octagon edges. Trace one line inward from each. Their crossing V fixes a tip of the gold center.
+\[t=\tan\frac{\pi}{8},\qquad V=\frac{m}{2}(1,t)\]
+Place M at (m,0) and the next edge midpoint at (m/$\sqrt{2}$,m/$\sqrt{2}$). Choose the contact angle 3$\pi$/8 from each edge as in the top right of Figure 3. Substitution along the two inward rays verifies the same point V at parameter m/2.
+\[V=M+\tfrac m2(-1,t)=M'+\tfrac m2(-t,-1),\qquad t=\sqrt2-1\]
+{\small Paired rays \href{https://cs.uwaterloo.ca/~csk/publications/Papers/kaplan_2005.pdf\#page=2}{Kaplan, sec. 3, figs. 1--2, p. 178}.\quad See also \href{https://cs.uwaterloo.ca/~csk/publications/Papers/kaplan_2005.pdf\#page=3}{Kaplan, fig. 3, p. 179}.}\par\medskip
+\bigskip{\large\textbf{Turn the template}}\par\smallskip Trace half a blue petal from V around the outer bend. Reflect it across the line OV to finish the outline. Cut eight copies, then fill the narrow gaps with brown wedges.
+\[F=\frac1{\sqrt2}\begin{pmatrix}1&1\\1&-1\end{pmatrix}\]
+Let a be the valley radius, with m = (1+$\sqrt{2}$)a. Choose the outer side distance b = (1+2$\sqrt{2}$)a to fit the observed joins. The half-path runs V,M,G,H. Reflect it to form the six vertices V,M,G,H,F(G),F(M).
+\[G=(b,(2-\sqrt2)a),\quad H=(b,(3-\sqrt2)a),\quad F^2=I\]
+{\small Reflected path \href{https://grail.cs.washington.edu/wp-content/uploads/2015/08/kaplan-2004-isp.pdf\#page=10}{Kaplan \& Salesin, fig. 7, p. 106}.\quad See also \href{https://grail.cs.washington.edu/wp-content/uploads/2015/08/kaplan-2004-isp.pdf\#page=10}{Kaplan \& Salesin, sec. 4.2.2, pp. 106--107}.}\par\medskip
+\bigskip{\large\textbf{Sort the pieces}}\par\smallskip Group the cuts by outline. Thirteen shapes, allowing for mirror images, make the 200 pieces in one square. At the next half-diagonal, exchange blue and gold.
+\[D=4(b+a)=8(1+\sqrt2)\,a\]
+The joining star lies at (b+a,b+a) relative to the flower. The 200 closed polygons form thirteen congruence classes. Their areas, computed from the vertices before joint allowance, provide an independent check on the fitted cell.
+\[\sum_{i=1}^{200} A_i=(192+128\sqrt2)a^2=\bigl[8(1+\sqrt2)a\bigr]^2=D^2\]
+{\small Repeat principle \href{https://tilingsearch.mit.edu/intro.pdf\#page=4}{Wichmann, p. 4}.\quad See also \href{https://cs.uwaterloo.ca/~csk/publications/Papers/kaplan_2005.pdf\#page=2}{Kaplan, sec. 3, fig. 2, p. 178}.}\par\medskip
+\vfill\hrule\smallskip {\small The cited papers supply geometric methods. Dimensions, cut counts and setting order are reconstructed here.}\clearpage
+{\small PATTERN ATLAS \hfill ZELLIJ BY HAND \enspace / \enspace C}\par\medskip\hrule\bigskip
+{\LARGE Diamonds and stars}\hfill Right border\par\smallskip
+\href{https://commons.wikimedia.org/wiki/File:Madrasa_Tachfinia_16-572162.jpg}{Tashfinia Madrasa, Tlemcen, Algeria}. Watercolor by \'Edouard Danjoy.\par\medskip
+\bigskip{\large\textbf{Make a small star}}\par\smallskip Draw a square whose corners sit a distance b from O. Turn a second square by one eighth of a turn. Trace the outside of both squares onto one piece of clay.
+\[\ell=b\cos\frac{\pi}{4}=\frac b{\sqrt2}\]
+In the plane the paper's extent formula reduces to the apothem r cos($\pi$/n). Put n=4 and r=b. Intersect the side x=$\ell$ with the rotated edge x+y=b to fix V. Wichmann calls this eight-pointed star a khatem.
+\[V=(\ell,b-\ell),\qquad |OV|=b\sqrt{2-\sqrt2}\]
+{\small Square case \href{https://grail.cs.washington.edu/wp-content/uploads/2015/08/kaplan-2004-isp.pdf\#page=19}{Kaplan \& Salesin, appendix B, p. 115}.\quad See also \href{https://tilingsearch.mit.edu/intro.pdf\#page=2}{Wichmann, p. 2}.}\par\medskip
+\bigskip{\large\textbf{Cut the pale gaps}}\par\smallskip Place a diamond beside a star, tip to tip. Each pale gap between two stars and two diamonds needs an outline of its own. We cut it as one ivory piece.
+\[p=2b+b=3b\]
+This is an adaptation of adding two radial extents. In a square of side p, two opposite corners contribute half a diamond in all. The other two contribute half a star. The remaining ten-sided piece accounts for about 42.5 percent of that square.
+\[A_{\rm pale}=p^2-\tfrac12\bigl[8b^2+4(2-\sqrt2)b^2\bigr]=(1+2\sqrt2)b^2\]
+{\small Touching extents \href{https://grail.cs.washington.edu/wp-content/uploads/2015/08/kaplan-2004-isp.pdf\#page=19}{Kaplan \& Salesin, appendix B, case 1, p. 115}.\quad See also \href{https://journals.openedition.org/archeosciences/pdf/6947\#page=5}{Charpentier et al., sec. 3, p. 268}.}\par\medskip
+\bigskip{\large\textbf{Follow the color}}\par\smallskip Two steps down the strip, the shapes return but sage and ochre trade places. Two more steps restore both. Lay out four rows to check the colors.
+\[\Lambda=\left\{(2mp,4np):m,n\in\mathbb Z\right\}\]
+Number columns i and rows j from a dark diamond, counting downward. Even i+j gives a diamond. Odd i+j gives a star. A shift by one row and one column preserves shape while changing color. The colored rectangle has twice the column spacing and four times the row spacing.
+\[A=(2p)(4p)=8p^2,\qquad N=4+4+8=16\]
+{\small Repeat principle \href{https://tilingsearch.mit.edu/intro.pdf\#page=4}{Wichmann, p. 4}.\quad See also \href{https://tilingsearch.mit.edu/intro.pdf\#page=2}{Wichmann, p. 2}.}\par\medskip
+\vfill\hrule\smallskip {\small The cited papers supply geometric methods. Dimensions, cut counts and setting order are reconstructed here.}\clearpage
+{\small PATTERN ATLAS \hfill ZELLIJ BY HAND}\par\medskip\hrule\bigskip
+{\LARGE Evidence and methods}\par\bigskip
+{\large\textbf{What survives}}\par\smallskip
+Danjoy's watercolor records the patterns. The order of assembly remains unknown. At the Meshouar Palace in the same city, Charpentier and colleagues document tile cut after firing, beveled backs and guidelines scored into lime mortar before individual pieces were set. We borrow this direct setting method as a local comparison. See \href{https://journals.openedition.org/archeosciences/pdf/6947\#page=5}{section 3, printed page 268}.\par\medskip
+Louis Werner reports a cutter using a finished piece as a template in a Fez workshop. That account describes a different place and a later practice. The order shown here is one way to work outward from a known center.\par\bigskip
+{\large\textbf{What the image can test}}\par\smallskip
+In the lower-left strip the strongest nonconstant brightness frequency around each of the three main centers is 18. The complete small flower is inferred from the cut-off fans above. In the middle-left panel the root-mean-square displacement of ten observed flower centers is about 0.23\% of the color period. For the right strip the corresponding error at 39 centers is about 1.47\% of one center spacing. These checks measure center positions only.\par\medskip
+We work at the centers of ideal joints before allowing for grout. In the drawing program each polygon has an ordered loop of vertices. The area of each face is computed by the shoelace formula with cyclic indexing.
+\[
+  A_i=\frac12\left|\sum_{j=0}^{n_i-1}
+  (x_j y_{j+1}-x_{j+1}y_j)\right|.
+\]
+The three cells contain 174, 200 and 16 outlines respectively in this model. A single physical piece could have been split differently. In the blue lattice, two outlines count as the same template when one can be translated, rotated or reflected onto the other.\par\bigskip
+{\large\textbf{Reading list}}\par\medskip
+\textbf{Wichmann, 2021} \href{https://tilingsearch.mit.edu/intro.pdf\#page=1}{A very simple introduction to the geometry of Islamic patterns}\par Pages 2--4 name the star, kite and petal, then explain how a region repeats.\par\medskip
+\textbf{Kaplan \& Salesin, 2004} \href{https://grail.cs.washington.edu/wp-content/uploads/2015/08/kaplan-2004-isp.pdf\#page=1}{Islamic Star Patterns in Absolute Geometry}\par Figures 7 and 9 explain the path construction. Appendices A and B give the triangle and polygon relations.\par\medskip
+\textbf{Kaplan, 2005} \href{https://cs.uwaterloo.ca/~csk/publications/Papers/kaplan_2005.pdf\#page=1}{Islamic Star Patterns from Polygons in Contact}\par Section 3 traces pairs of rays from edge midpoints. Figure 3 shows the octagon example.\par\medskip
+\textbf{Charpentier et al., 2019} \href{https://doi.org/10.4000/archeosciences.6947}{Palais du Meshouar (Tlemcen, Alg\'erie)}\par Section 3, p. 268, describes fired pieces, beveled edges and setting out the design in lime mortar at another Tlemcen site.\par\medskip
+\textbf{Werner, 2001} \href{https://archive.aramcoworld.com/issue/200103/zillij.in.fez.htm}{Zillij in Fez}\par A contemporary cutter traces a finished piece onto a glazed tile. This comparison concerns cutting in Fez.\par\medskip
+\end{document}

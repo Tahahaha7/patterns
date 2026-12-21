@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="theme-color" content="#f5f1e9">
+ <title>Zellij by hand · Pattern Atlas</title>
+ <meta property="og:title" content="Zellij by hand · Pattern Atlas">
+ <meta property="og:description" content="Cut a petal, turn each pair and set the rows. Explore the geometry of three Tlemcen mosaics.">
+ <meta property="og:image" content="./atelier/Zellij-by-hand.jpg">
+ <meta property="og:image:alt" content="One petal, the rosette and the complete field with their equations">
+ <meta name="description" content="A scroll through the making of three Tlemcen mosaics, from cut ceramic pieces to complete fields. After the watercolor by Édouard Danjoy.">
+ <link rel="icon" href="./assets/mark.svg">
+ <link rel="preload" href="./assets/serif.woff" as="font" type="font/woff" crossorigin>
+ <link rel="preload" href="./assets/italic.woff" as="font" type="font/woff" crossorigin>
+ <link rel="preload" href="./assets/sans.woff" as="font" type="font/woff" crossorigin>
+ <link rel="preload" as="image" href="./atelier/sun.webp">
+ <link rel="stylesheet" href="./atelier/hand.css">
+ <script type="module" src="./atelier/hand.js"></script>
+</head>
+<body>
+<header>
+ <a href="#sources">Sources</a>
+</header>
+<main id="top">
+ <div class="journey">
+  <figure aria-label="An animated reconstruction of the mosaic">
+   <div id="art">
+   <canvas id="table" width="1120" height="1120" role="img" aria-label="An eighteen-petal flower with loose tiles resting beside it"></canvas>
+   <a hidden aria-label="Study Eighteen petals" class="A" href="#sun"></a><a hidden aria-label="Study Blue and gold" class="B" href="#weave"></a><a hidden aria-label="Study Diamonds and stars" class="C" href="#border"></a>
+   </div>
+   <figcaption id="tally"></figcaption>
+   <noscript><img src="./assets/tashfinia.webp" alt="The Tashfinia watercolor"></noscript>
+  </figure>
+  <div class="text">
+   <section class="cover" data-stage data-art="An eighteen-petal flower with loose cut tiles ready to be set along the radial guides.">
+    <div class="cover-text">
+     <div class="place">Tlemcen, Algeria</div>
+     <h1>Zellij<br><em>by hand</em></h1>
+     <a class="stamp" href="#plate">
+      <img src="./assets/tashfinia.webp" id="original" width="800" height="522" alt="Danjoy’s watercolor of the Tashfinia Madrasa">
+      <span>Three mosaics from the<br>Tashfinia Madrasa<small>Watercolor by Édouard Danjoy</small></span>
+     </a>
+    </div>
+    <a class="hint" href="#plate"><i></i>Scroll to set the tiles</a>
+   </section>
+   <section id="plate" data-stage data-art="Danjoy’s watercolor, marked at the lower left, middle left, and far right.">
+    <div class="copy">
+     <div class="place">The watercolor</div>
+     <h2>Before the first tile</h2>
+     <p>At Tlemcen’s Meshouar Palace, artisans cut fired tiles, beveled the edges and scratched guidelines into lime mortar. They set the pieces one by one.</p>
+     <p>Danjoy painted a different building in the same city. His watercolor preserves the patterns. The cutting plans and the order you’ll see are our reconstruction.</p>
+     <div class="footnote">Local evidence · <a href="https://journals.openedition.org/archeosciences/pdf/6947#page=5" target="_blank" rel="noopener noreferrer">Charpentier et al., §3, p. 268</a><br>Image · <a href="https://commons.wikimedia.org/wiki/File:Madrasa_Tachfinia_16-572162.jpg" target="_blank" rel="noopener noreferrer">Danjoy</a></div>
+     <nav aria-label="Jump to a mosaic"><a href="#sun"><em>A</em>Eighteen petals</a><a href="#weave"><em>B</em>Blue and gold</a><a href="#border"><em>C</em>Diamonds and stars</a></nav>
+    </div>
+   </section>
+
+ <section id="sun" class="leaf" data-stage data-art="A radial grid with one outlined petal. The flank at height w meets a dividing ray at C.">
+  <div class="copy">
+   <div class="fragment"><span data-piece="sun" aria-hidden="true"></span><div><em>A &nbsp; Eighteen petals</em>Lower left of the plate</div></div>
+   <h2>Score the guides</h2>
+   <p>Mark the center O in the mortar. Draw eighteen rays for the petal axes. Bisect the gap between two rays. This line meets the petal edge at C, a height w above the axis.</p>
+   <div class="equation"><img src="./atelier/sun.svg" style="width:12.90027em;aspect-ratio:12.90027/1.96651" alt="\alpha=\frac{\pi}{18},\qquad C=(w\cot\alpha,w)"></div>
+   <p class="relation">The half-angle α fixes the crossing of y = w and y = x tan α. The petal count comes from the painting.</p>
+   <div class="footnote">Rosette construction · <a href="https://grail.cs.washington.edu/wp-content/uploads/2015/08/kaplan-2004-isp.pdf#page=11" target="_blank" rel="noopener noreferrer">Kaplan &amp; Salesin, fig. 9, p. 107</a><br>Right triangle · <a href="https://grail.cs.washington.edu/wp-content/uploads/2015/08/kaplan-2004-isp.pdf#page=19" target="_blank" rel="noopener noreferrer">Kaplan &amp; Salesin, appendix A, p. 115</a></div>
+  </div>
+ </section>
+ <section id="cut" class="leaf" data-stage data-art="Four triangular offcuts separate from a glazed rectangular strip, exposing one six-sided petal.">
+  <div class="copy">
+   <div class="fragment"><span data-piece="sun" aria-hidden="true"></span><div><em>A &nbsp; Eighteen petals</em>Lower left of the plate</div></div>
+   <h2>Cut one petal</h2>
+   <p>Start with a strip of fired, glazed clay as wide as the petal. Remove four corners. Keep this six-sided piece as the pattern for the next seventeen.</p>
+   <div class="equation"><img src="./atelier/cut.svg" style="width:11.20155em;aspect-ratio:11.20155/1.37628" alt="|OT|=w\bigl(\cot\alpha-\cot 2\alpha\bigr)"></div>
+   <p class="relation">To locate the inner point T, subtract the horizontal run of the sloping cut from the horizontal coordinate of C. This is our cutting plan.</p>
+   <div class="footnote">Path geometry · <a href="https://grail.cs.washington.edu/wp-content/uploads/2015/08/kaplan-2004-isp.pdf#page=11" target="_blank" rel="noopener noreferrer">Kaplan &amp; Salesin, fig. 9, p. 107</a><br>Template practice · <a href="https://archive.aramcoworld.com/issue/200103/zillij.in.fez.htm" target="_blank" rel="noopener noreferrer">Werner, Zillij in Fez, 2001</a></div>
+  </div>
+ </section>
+ <section id="rosette" class="leaf" data-stage data-art="Eighteen repeated petals and eighteen kites build a flower around the center star.">
+  <div class="copy">
+   <div class="fragment"><span data-piece="sun" aria-hidden="true"></span><div><em>A &nbsp; Eighteen petals</em>Lower left of the plate</div></div>
+   <h2>Close the flower</h2>
+   <p>Seat the dark star first. Lay a petal against it, then slip a four-sided kite into the gap. Turn the same pair one sector at a time.</p>
+   <div class="equation"><img src="./atelier/rosette.svg" style="width:12.84279em;aspect-ratio:12.84279/1.33175" alt="z_k=z_0\,e^{2\pi i k/18},\quad 0\le k&lt;18"></div>
+   <p class="relation">The turn carries every vertex of the first pair to its next position. One center and eighteen pairs make 37 pieces.</p>
+   <div class="footnote">Rotation and reflection · <a href="https://grail.cs.washington.edu/wp-content/uploads/2015/08/kaplan-2004-isp.pdf#page=10" target="_blank" rel="noopener noreferrer">Kaplan &amp; Salesin, fig. 7, p. 106</a><br>Piece names · <a href="https://tilingsearch.mit.edu/intro.pdf#page=3" target="_blank" rel="noopener noreferrer">Wichmann, p. 3</a></div>
+  </div>
+ </section>
+ <section id="rows" class="leaf" data-stage data-art="Connector tiles fit between two staggered rows of twelve- and eighteen-petal flowers.">
+  <div class="copy">
+   <div class="fragment"><span data-piece="sun" aria-hidden="true"></span><div><em>A &nbsp; Eighteen petals</em>Lower left of the plate</div></div>
+   <h2>Bridge the rows</h2>
+   <p>Fit the turquoise shoulders and small stars. Set a smaller flower halfway across the gap between two large ones. This puts three centers at the corners of an equilateral triangle.</p>
+   <div class="equation"><img src="./atelier/rows.svg" style="width:11.35401em;aspect-ratio:11.35401/2.44097" alt="h=\sqrt{d^2-(d/2)^2}=\frac{\sqrt3}{2}d"></div>
+   <p class="relation">We infer twelve petals from the clipped fans. Their measured row height is about 0.853d, close to the ideal 0.866d.</p>
+   <div class="footnote">Repeat principle · <a href="https://tilingsearch.mit.edu/intro.pdf#page=4" target="_blank" rel="noopener noreferrer">Wichmann, p. 4</a></div>
+  </div>
+ </section>
+ <section id="weave" class="leaf" data-stage data-art="Two rays begin at adjacent side midpoints on an octagon and meet at V.">
+  <div class="copy">
+   <div class="fragment"><span data-piece="weave" aria-hidden="true"></span><div><em>B &nbsp; Blue and gold</em>Middle left of the plate</div></div>
+   <h2>Meet at a point</h2>
+   <p>In the blue flower, mark the midpoints M and M′ of two neighboring octagon edges. Trace one line inward from each. Their crossing V fixes a tip of the gold center.</p>
+   <div class="equation"><img src="./atelier/weave.svg" style="width:12.02108em;aspect-ratio:12.02108/1.96651" alt="t=\tan\frac{\pi}{8},\qquad V=\frac{m}{2}(1,t)"></div>
+   <p class="relation">Here m is the distance OM. The horizontal coordinate of V is half of m. These coordinates specialize Kaplan’s method.</p>
+   <div class="footnote">Paired rays · <a href="https://cs.uwaterloo.ca/~csk/publications/Papers/kaplan_2005.pdf#page=2" target="_blank" rel="noopener noreferrer">Kaplan, §3, figs. 1–2, p. 178</a><br>Octagon example · <a href="https://cs.uwaterloo.ca/~csk/publications/Papers/kaplan_2005.pdf#page=3" target="_blank" rel="noopener noreferrer">Kaplan, fig. 3, p. 179</a></div>
+  </div>
+ </section>
+ <section id="fold" class="leaf" data-stage data-art="A yellow star receives eight blue petals and eight smaller brown wedges.">
+  <div class="copy">
+   <div class="fragment"><span data-piece="weave" aria-hidden="true"></span><div><em>B &nbsp; Blue and gold</em>Middle left of the plate</div></div>
+   <h2>Turn the template</h2>
+   <p>Trace half a blue petal from V around the outer bend. Reflect it across the line OV to finish the outline. Cut eight copies, then fill the narrow gaps with brown wedges.</p>
+   <div class="equation"><img src="./atelier/fold.svg" style="width:8.14234em;aspect-ratio:8.14234/2.65429" alt="F=\frac1{\sqrt2}\begin{pmatrix}1&amp;1\\1&amp;-1\end{pmatrix}"></div>
+   <p class="relation">F leaves the line OV fixed and reverses the direction across it. This matrix is our version of the paper’s reflection.</p>
+   <div class="footnote">Reflected path · <a href="https://grail.cs.washington.edu/wp-content/uploads/2015/08/kaplan-2004-isp.pdf#page=10" target="_blank" rel="noopener noreferrer">Kaplan &amp; Salesin, fig. 7, p. 106</a></div>
+  </div>
+ </section>
+ <section id="infill" class="leaf" data-stage data-art="Additional flowers and interlocking brown polygons fill a square lattice.">
+  <div class="copy">
+   <div class="fragment"><span data-piece="weave" aria-hidden="true"></span><div><em>B &nbsp; Blue and gold</em>Middle left of the plate</div></div>
+   <h2>Sort the pieces</h2>
+   <p>Group the cuts by outline. Thirteen shapes, allowing for mirror images, make the 200 pieces in one square. At the next half-diagonal, exchange blue and gold.</p>
+   <div class="equation"><img src="./atelier/infill.svg" style="width:12.13467em;aspect-ratio:12.13467/1.38221" alt="D=4(b+a)=8(1+\sqrt2)\,a"></div>
+   <p class="relation">The radius to a valley of the central star is a. The outer bend is b = (1 + 2√2)a from the vertical axis. Four joining intervals give the repeat D.</p>
+   <div class="footnote">Repeat principle · <a href="https://tilingsearch.mit.edu/intro.pdf#page=4" target="_blank" rel="noopener noreferrer">Wichmann, p. 4</a></div>
+  </div>
+ </section>
+ <section id="border" class="leaf" data-stage data-art="An upright square and a rotated square give the outline of one brown eight-pointed tile.">
+  <div class="copy">
+   <div class="fragment"><span data-piece="border" aria-hidden="true"></span><div><em>C &nbsp; Diamonds and stars</em>Right border of the plate</div></div>
+   <h2>Make a small star</h2>
+   <p>Draw a square whose corners sit a distance b from O. Turn a second square by one eighth of a turn. Trace the outside of both squares onto one piece of clay.</p>
+   <div class="equation"><img src="./atelier/border.svg" style="width:7.70894em;aspect-ratio:7.70894/2.47208" alt="\ell=b\cos\frac{\pi}{4}=\frac b{\sqrt2}"></div>
+   <p class="relation">The paper’s polygon formula gives the distance ℓ from the center to a side. The edges x = ℓ and x + y = b cross at the valley V.</p>
+   <div class="footnote">Square case · <a href="https://grail.cs.washington.edu/wp-content/uploads/2015/08/kaplan-2004-isp.pdf#page=19" target="_blank" rel="noopener noreferrer">Kaplan &amp; Salesin, appendix B, p. 115</a><br>Star name · <a href="https://tilingsearch.mit.edu/intro.pdf#page=2" target="_blank" rel="noopener noreferrer">Wichmann, p. 2</a></div>
+  </div>
+ </section>
+ <section id="pale" class="leaf" data-stage data-art="Four diamonds, four small stars and eight pale pieces are set into a repeating rectangle.">
+  <div class="copy">
+   <div class="fragment"><span data-piece="border" aria-hidden="true"></span><div><em>C &nbsp; Diamonds and stars</em>Right border of the plate</div></div>
+   <h2>Cut the pale gaps</h2>
+   <p>Place a diamond beside a star, tip to tip. Each pale gap between two stars and two diamonds needs an outline of its own. We cut it as one ivory piece.</p>
+   <div class="equation"><img src="./atelier/pale.svg" style="width:6.83029em;aspect-ratio:6.83029/1.06651" alt="p=2b+b=3b"></div>
+   <p class="relation">We fit a diamond radius twice the star radius. Adding the two gives the center spacing p. The pale seams are uncertain.</p>
+   <div class="footnote">Touching extents · <a href="https://grail.cs.washington.edu/wp-content/uploads/2015/08/kaplan-2004-isp.pdf#page=19" target="_blank" rel="noopener noreferrer">Kaplan &amp; Salesin, appendix B, case 1, p. 115</a></div>
+  </div>
+ </section>
+ <section id="repeat" class="leaf" data-stage data-art="The reconstructed diamonds, stars and ivory pieces repeat across the plane.">
+  <div class="copy">
+   <div class="fragment"><span data-piece="border" aria-hidden="true"></span><div><em>C &nbsp; Diamonds and stars</em>Right border of the plate</div></div>
+   <h2>Follow the color</h2>
+   <p>Two steps down the strip, the shapes return but sage and ochre trade places. Two more steps restore both. Lay out four rows to check the colors.</p>
+   <div class="equation"><img src="./atelier/repeat.svg" style="width:12.50365em;aspect-ratio:12.50365/1.17719" alt="\Lambda=\left\{(2mp,4np):m,n\in\mathbb Z\right\}"></div>
+   <p class="relation">The painted strip gives the color order. One repeat uses four diamonds, four stars and eight ivory pieces. The wider field is a prediction.</p>
+   <div class="footnote">Repeat principle · <a href="https://tilingsearch.mit.edu/intro.pdf#page=4" target="_blank" rel="noopener noreferrer">Wichmann, p. 4</a></div>
+  </div>
+ </section>
+  </div>
+ </div>
+ <section id="sources">
+  <div class="notes">
+   <div>
+    <div class="place">Pattern Atlas</div>
+    <h2>Sources <em>&amp; derivations</em></h2>
+    <p>Each equation links to the geometric idea behind it. We derived the coordinates, dimensions and tile counts for this watercolor. The original cutters may have divided a shape differently.</p>
+    <p class="files"><a href="./atelier/Zellij-by-hand.pdf" target="_blank">Derivations in PDF</a> <a href="./atelier/Zellij-by-hand.tex" download>LaTeX</a> <a href="./atelier/workshop.zip" download>Research files</a></p>
+   </div>
+   <div class="books"><article><h3><a href="https://tilingsearch.mit.edu/intro.pdf#page=1" target="_blank" rel="noopener noreferrer">Wichmann, 2021</a></h3><p><em>A very simple introduction to the geometry of Islamic patterns.</em> Pages 2–4 name the star, kite and petal, then explain how a region repeats.</p></article><article><h3><a href="https://grail.cs.washington.edu/wp-content/uploads/2015/08/kaplan-2004-isp.pdf#page=1" target="_blank" rel="noopener noreferrer">Kaplan &amp; Salesin, 2004</a></h3><p><em>Islamic Star Patterns in Absolute Geometry.</em> Figures 7 and 9 explain the path construction. Appendices A and B give the triangle and polygon relations.</p></article><article><h3><a href="https://cs.uwaterloo.ca/~csk/publications/Papers/kaplan_2005.pdf#page=1" target="_blank" rel="noopener noreferrer">Kaplan, 2005</a></h3><p><em>Islamic Star Patterns from Polygons in Contact.</em> Section 3 traces pairs of rays from edge midpoints. Figure 3 shows the octagon example.</p></article><article><h3><a href="https://doi.org/10.4000/archeosciences.6947" target="_blank" rel="noopener noreferrer">Charpentier et al., 2019</a></h3><p><em>Palais du Meshouar (Tlemcen, Algérie).</em> Section 3, p. 268, describes fired pieces, beveled edges and setting out the design in lime mortar at another Tlemcen site.</p></article><article><h3><a href="https://archive.aramcoworld.com/issue/200103/zillij.in.fez.htm" target="_blank" rel="noopener noreferrer">Werner, 2001</a></h3><p><em>Zillij in Fez.</em> A contemporary cutter traces a finished piece onto a glazed tile. This comparison concerns cutting in Fez.</p></article>
+   <article><h3><a href="https://commons.wikimedia.org/wiki/File:Madrasa_Tachfinia_16-572162.jpg" target="_blank" rel="noopener noreferrer">Édouard Danjoy</a></h3><p>Tashfinia Madrasa, Tlemcen, Algeria. Wikimedia Commons records the public-domain watercolor under French heritage reference AP04R01300.</p></article>
+   </div>
+  </div>
+  <footer><a href="#top">Back to the start</a><div>Earlier editions &nbsp; <a href="./first.html">Gallery</a> &nbsp; <a href="./dial.html">Turning dial</a></div></footer>
+ </section>
+</main>
+</body>
+</html>
