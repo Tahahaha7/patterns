@@ -27,6 +27,7 @@ const output=html`<!doctype html>
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
  <meta name="theme-color" content="#f5f1e9">
+ <meta name="author" content="Taha Bouhoun">
  <title>Zellij by hand · Pattern Atlas</title>
  <meta property="og:title" content="Zellij by hand · Pattern Atlas">
  <meta property="og:description" content="Cut a petal, turn each pair and set the rows. Explore the geometry of three Tlemcen mosaics.">
@@ -43,6 +44,7 @@ const output=html`<!doctype html>
 </head>
 <body>
 <header>
+ <span class="byline">A project by <a rel="author" href="https://tahabouhoun.github.io/">Taha Bouhoun</a></span>
  <a href="#sources">Sources</a>
 </header>
 <main id="top">

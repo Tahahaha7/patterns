@@ -21,6 +21,9 @@ img,canvas{display:block}
 h1,h2{font:400 1em/.99 var(--serif);letter-spacing:-.046em}
 header{display:flex;align-items:center;justify-content:flex-end;position:absolute;inset:0 0 auto;width:var(--w);margin:auto;padding:0 calc(var(--w)*.044);height:clamp(72px,10svh,105px);z-index:5}
 header a{font-size:.97rem;text-decoration:none}
+.byline{font-size:clamp(.875rem,1vw,.97rem);color:var(--light);margin-right:clamp(1.2rem,3vw,3rem)}
+.byline a{font-size:inherit;color:var(--ink);text-decoration:underline;text-decoration-color:#77554460}
+.byline a:hover{color:var(--red);text-decoration-color:currentColor}
 a.brand{display:inline-flex;align-items:center;gap:11px;font-size:1.16rem;letter-spacing:-.035em}
 .brand img{filter:brightness(.58) sepia(.7)}
 .journey{width:var(--w);display:grid;grid-template-columns:43fr 57fr;align-items:start;margin-inline:auto}
