@@ -45,7 +45,6 @@ const output=html`<!doctype html>
 <body>
 <header>
  <span class="byline">A project by <a rel="author" href="https://tahabouhoun.github.io/">Taha Bouhoun</a></span>
- <a href="#sources">Sources</a>
 </header>
 <main id="top">
  <div class="journey">
